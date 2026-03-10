@@ -1,0 +1,46 @@
+/* วิดีโอพื้นหลัง */
+#bgVideo {
+ position: fixed;
+ right: 0;
+ bottom: 0;
+ min-width: 100%;
+ min-height: 100%;
+ z-index: -1;
+ object-fit: cover;
+}
+
+/* จัดกึ่งกลางหน้าจอ */
+.form-wrapper {
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ min-height: 100vh;
+ padding-top: 80px; /* กันโดน Navbar ทับ */
+}
+
+/* ปรับฟอร์มให้โปร่งแสง */
+.form-card {
+ background-color: rgba(255, 255, 255, 0.7) !important;
+ border-radius: 15px;
+ width: 100%;
+ max-width: 500px;
+ border: none;
+}
+
+/* Navbar โปร่งแสง */
+.custom-nav {
+ background-color: rgba(0, 0, 0, 0.4);
+ backdrop-filter: blur(5px);
+}
+
+/* ปุ่ม Play / Stop */
+.btn-ctrl {
+ background: #000;
+ color: #fff;
+ padding: 5px 20px;
+ margin: 0 5px;
+ border-radius: 4px;
+}
+.play { border: 2px solid #ffc107; }
+.stop { border: 2px solid #dc3545; }
